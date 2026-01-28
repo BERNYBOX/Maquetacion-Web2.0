@@ -1,0 +1,801 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+.header-principal {
+    width: 100%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: fixe;
+}
+.barra-superior {
+    background: #1a1a1a;
+    color: white;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+.info-contacto {
+    display: flex;
+    gap: 30px;
+}
+.redes-sociales,
+.redes-footer {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.redes-footer {
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+}
+.redes-sociales img,
+.redes-footer img {
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+.redes-footer img {
+    border-radius: 50%;
+}
+.redes-sociales img:hover,
+.redes-footer img:hover {
+    transform: scale(1.1);
+}
+.redes-footer img:hover {
+    transform: scale(1.2);
+}
+.barra-logo {
+    background: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.barra-logo h1 {
+    font-size: 24px;
+    color: #1a1a1a;
+    flex-grow: 1;
+    text-align: center;
+}
+.btn-donacion,
+.btn-boletines,
+.btn-leer-mas {
+    background: #E42313;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+.btn-boletines,
+.btn-leer-mas {
+    display: inline-block;
+    padding: 12px 30px;
+}
+.btn-leer-mas {
+    width: fit-content;
+}
+.btn-donacion {
+    font-size: 14px;
+}
+.btn-donacion:hover,
+.btn-boletines:hover,
+.btn-leer-mas:hover,
+.btn-subir:hover {
+    background: #c41d10;
+}
+.navegacion {
+    background: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    border-top: 1px solid #eee;
+}
+.navegacion a {
+    color: #1a1a1a;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s;
+}
+.navegacion a:hover,
+.navegacion a.activo {
+    color: #E42313;
+    border-bottom-color: #E42313;
+}
+.btn-subir {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #E42313;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+    transition: all 0.3s;
+}
+.btn-subir:hover {
+    transform: translateY(-5px);
+}
+main {
+    margin-top: 0;
+}
+.seccion-servicios,
+.seccion-noticias {
+    padding: 80px 5%;
+}
+.seccion-servicios {
+    background: #f5f5f5;
+}
+.seccion-servicios h2,
+.seccion-noticias h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #1a1a1a;
+    margin-bottom: 50px;
+}
+.contenedor-servicios {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+}
+.servicios-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.tarjeta-servicio,
+.tarjeta-donacion {
+    background: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.tarjeta-servicio {
+    transition: transform 0.3s;
+}
+.tarjeta-servicio:hover,
+.tarjeta-noticia:hover {
+    transform: translateY(-5px);
+}
+.tarjeta-servicio img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+}
+.tarjeta-servicio h3 {
+    font-size: 18px;
+    color: #1a1a1a;
+}
+.tarjeta-donacion {
+    padding: 40px 30px;
+    background: #f0f0f0;
+    max-width: 300px;
+    box-sizing: content-box;
+}
+.icono-corazon {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+}
+.tarjeta-donacion h3 {
+    font-size: 24px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+.tarjeta-donacion p {
+    color: #666;
+    margin-bottom: 20px;
+}
+.seccion-institucion {
+    background: #3a3a3a;
+    color: white;
+    text-align: center;
+    padding: 80px 5%;
+}
+.icono-maletin {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 30px;
+    border-radius: 50%;
+}
+.seccion-institucion h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.seccion-institucion p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.noticias-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.tarjeta-noticia {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+.tarjeta-noticia img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.contenido-noticia {
+    padding: 20px;
+}
+.etiqueta-noticia {
+    display: inline-block;
+    background: #E42313;
+    color: white;
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.contenido-noticia h3 {
+    font-size: 18px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+.fecha {
+    color: #999;
+    font-size: 14px;
+}
+.seccion-voluntariado {
+    display: flex;
+    min-height: 400px;
+}
+.columna-naranja {
+    background: #D67449;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+}
+.columna-naranja h2 {
+    font-size: 48px;
+    color: #1a1a1a;
+    font-weight: bold;
+}
+.columna-negra {
+    background: #1a1a1a;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 50px;
+    color: white;
+}
+.columna-negra h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.columna-negra p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+.info-adicional {
+    background: #fff5f5;
+    padding: 40px 5%;
+    border-left: 5px solid #E42313;
+    margin: 40px 5%;
+    border-radius: 10px;
+}
+.info-adicional h2 {
+    color: #E42313;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.info-adicional p {
+    color: #666;
+    font-size: 16px;
+}
+.pie-pagina {
+    background: #0a2a3a;
+    color: white;
+    padding: 50px 5%;
+    text-align: center;
+}
+.contenido-footer h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.contenido-footer p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+.contenido-footer a {
+    color: #E42313;
+    text-decoration: none;
+    font-weight: bold;
+}
+.contenido-footer a:hover {
+    text-decoration: underline;
+}
+.copyright {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #999;
+}
+@media (max-width: 768px) {
+    .barra-superior,
+    .barra-logo {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .info-contacto {
+        flex-direction: column;
+        gap: 5px;
+    }
+    .barra-logo h1 {
+        font-size: 18px;
+    }
+    .navegacion {
+        flex-direction: column;
+        gap: 0;
+    }
+    .navegacion a {
+        border-bottom: 1px solid #eee;
+        border-left: 3px solid transparent;
+        padding: 12px 20px;
+    }
+    
+    .navegacion a:hover,
+    .navegacion a.activo {
+        border-bottom-color: #eee;
+        border-left-color: #E42313;
+    }
+    .contenedor-servicios,
+    .seccion-voluntariado {
+        flex-direction: column;
+    }
+    .servicios-grid,
+    .noticias-grid {
+        grid-template-columns: 1fr;
+    }
+    .tarjeta-donacion {
+        max-width: 100%;
+    }
+    .columna-naranja h2 {
+        font-size: 32px;
+    }
+    .columna-negra h3 {
+        font-size: 22px;
+    }
+    .btn-subir {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+@media (min-width: 1200px) {
+    .barra-superior,
+    .barra-logo,
+    .navegacion,
+    .seccion-servicios,
+    .seccion-institucion,
+    .seccion-noticias,
+    .info-adicional,
+    .pie-pagina {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+}
+
+
+.seccion-hero-mision {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.seccion-hero-mision .imagen-hero {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.overlay-hero {
+    position: absolute;
+    bottom: 60px;
+    left: 5%;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px 40px;
+    border-radius: 5px;
+    z-index: 10;
+}
+
+.overlay-hero h2 {
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Sección Misión Contenido */
+.seccion-mision-contenido {
+    padding: 80px 5%;
+    background: white;
+}
+
+.contenedor-mision {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.texto-mision {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    text-align: center;
+    margin-bottom: 60px;
+    font-style: italic;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Imagen histórica completa */
+.imagenes-historicas {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta-historia {
+    width: 100%;
+}
+
+.tarjeta-historia img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Sección Historia */
+.seccion-historia {
+    padding: 80px 5%;
+    background: #f5f5f5;
+}
+
+.contenedor-historia {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.seccion-historia h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #1a1a1a;
+    margin-bottom: 60px;
+}
+
+/* Línea de tiempo */
+.linea-tiempo {
+    position: relative;
+    padding: 40px 0;
+}
+
+.linea-tiempo::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #E42313;
+    transform: translateX(-50%);
+}
+
+.evento-historia {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.evento-historia:nth-child(odd) {
+    flex-direction: row;
+}
+
+.evento-historia:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.fecha-evento {
+    flex: 1;
+    text-align: right;
+    padding-right: 40px;
+}
+
+.evento-historia:nth-child(even) .fecha-evento {
+    text-align: left;
+    padding-right: 0;
+    padding-left: 40px;
+}
+
+.fecha-evento span {
+    display: inline-block;
+    background: #E42313;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.contenido-evento {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contenido-evento h3 {
+    font-size: 22px;
+    color: #E42313;
+    margin-bottom: 10px;
+}
+
+.contenido-evento p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Sección Valores */
+.seccion-valores {
+    padding: 80px 5%;
+    background: white;
+}
+
+.seccion-valores h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #1a1a1a;
+    margin-bottom: 60px;
+}
+
+.grid-valores {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.tarjeta-valor {
+    background: #f5f5f5;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 10px;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.tarjeta-valor:hover {
+    transform: translateY(-5px);
+    border-color: #E42313;
+    box-shadow: 0 5px 20px rgba(228, 35, 19, 0.2);
+}
+
+.icono-valor {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    background: #E42313;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icono-valor img {
+    width: 50px;
+    height: 50px;
+    filter: brightness(0) invert(1);
+}
+
+.tarjeta-valor h3 {
+    font-size: 22px;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.tarjeta-valor p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Sección Equipo */
+.seccion-equipo {
+    padding: 80px 5%;
+    background: #f5f5f5;
+}
+
+.seccion-equipo h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #1a1a1a;
+    margin-bottom: 60px;
+}
+
+.grid-equipo {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.tarjeta-miembro {
+    background: white;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.tarjeta-miembro:hover {
+    transform: translateY(-5px);
+}
+
+.foto-miembro {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background: #e0e0e0;
+}
+
+.foto-miembro img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tarjeta-miembro h3 {
+    font-size: 20px;
+    color: #1a1a1a;
+    padding: 20px 20px 10px;
+}
+
+.cargo {
+    font-size: 16px;
+    color: #E42313;
+    font-weight: bold;
+    padding: 0 20px 20px;
+}
+
+/* Responsive Design - Estilos Adicionales */
+@media (max-width: 768px) {
+    .overlay-hero h2 {
+        font-size: 32px;
+    }
+    
+    .seccion-hero-mision {
+        height: 350px;
+    }
+    
+    .overlay-hero {
+        bottom: 30px;
+        left: 5%;
+        right: 5%;
+        padding: 15px 25px;
+    }
+    
+    .texto-mision {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+    
+    /* Línea de tiempo en móvil */
+    .linea-tiempo::before {
+        left: 30px;
+    }
+    
+    .evento-historia,
+    .evento-historia:nth-child(even) {
+        flex-direction: column;
+        padding-left: 60px;
+    }
+    
+    .fecha-evento,
+    .evento-historia:nth-child(even) .fecha-evento {
+        text-align: left;
+        padding: 0;
+        margin-bottom: 15px;
+    }
+    
+    .fecha-evento span {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+    
+    .contenido-evento {
+        padding: 20px;
+    }
+    
+    .grid-valores {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-equipo {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .seccion-hero-mision,
+    .seccion-mision-contenido,
+    .seccion-historia,
+    .seccion-valores,
+    .seccion-equipo {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+    
+    .overlay-hero {
+        left: 10%;
+    }
+}
